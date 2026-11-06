@@ -1,0 +1,126 @@
+{
+ "id": "dataverse_10_34894_tmf6j8",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/dataverse_10_34894_tmf6j8/bids",
+ "n_recordings": 27,
+ "n_read": 27,
+ "read_errors": [],
+ "by_type": {
+  "hbo": {
+   "recordings": 27,
+   "verdict": "FLAG",
+   "verdict_counts": {
+    "FLAG": 20,
+    "OK": 7
+   },
+   "reasons": {
+    "declared unit implies median SD 72.1 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 51.4 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 73.9 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 94.4 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 65 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 77.7 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 94.3 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 54.4 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 70.6 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 97.1 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 53.9 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 66.9 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 53.5 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 64.6 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 55.3 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 65.7 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 62.7 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 76.2 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 89.5 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1,
+    "declared unit implies median SD 62.3 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1
+   },
+   "units_channels_tsv": {
+    "uM": 594
+   },
+   "units_snirf": {
+    "uM": 594
+   },
+   "median_channel_sd_p50": 62.7476,
+   "median_channel_sd_range": [
+    28.7537,
+    97.1017
+   ],
+   "median_level_p50": -0.579415,
+   "magnitude_suggests": {
+    "nM": 20
+   },
+   "flag_examples": [
+    "sub-20/nirs/sub-20_task-attentionalblink_nirs.snirf",
+    "sub-23/nirs/sub-23_task-attentionalblink_nirs.snirf",
+    "sub-24/nirs/sub-24_task-attentionalblink_nirs.snirf",
+    "sub-25/nirs/sub-25_task-attentionalblink_nirs.snirf",
+    "sub-26/nirs/sub-26_task-attentionalblink_nirs.snirf",
+    "sub-27/nirs/sub-27_task-attentionalblink_nirs.snirf",
+    "sub-33/nirs/sub-33_task-attentionalblink_nirs.snirf",
+    "sub-34/nirs/sub-34_task-attentionalblink_nirs.snirf",
+    "sub-35/nirs/sub-35_task-attentionalblink_nirs.snirf",
+    "sub-36/nirs/sub-36_task-attentionalblink_nirs.snirf"
+   ]
+  },
+  "hbr": {
+   "recordings": 27,
+   "verdict": "FLAG",
+   "verdict_counts": {
+    "OK": 26,
+    "FLAG": 1
+   },
+   "reasons": {
+    "declared unit implies median SD 51.9 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)": 1
+   },
+   "units_channels_tsv": {
+    "uM": 594
+   },
+   "units_snirf": {
+    "uM": 594
+   },
+   "median_channel_sd_p50": 26.8454,
+   "median_channel_sd_range": [
+    5.99722,
+    51.8864
+   ],
+   "median_level_p50": -0.740291,
+   "magnitude_suggests": {
+    "nM": 1
+   },
+   "flag_examples": [
+    "sub-51/nirs/sub-51_task-attentionalblink_nirs.snirf"
+   ]
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "7.8125": 27
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 27
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 27,
+  "events_total": 10056,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [
+  "hbo: declared unit implies median SD 72.1 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3); declared unit implies median SD 51.4 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)",
+  "hbr: declared unit implies median SD 51.9 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)"
+ ],
+ "verdict": "FLAG",
+ "seconds": 4.1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "dataverse_10_34894_tmf6j8",
+ "cid": "doi:10.34894/tmf6j8",
+ "decision": "convert",
+ "reason": "goal300 new",
+ "family": "NIRS-toolbox nirs.core.Data (.mat)",
+ "fam_order": "1",
+ "hours": "",
+ "participants": "",
+ "format": "NIRS-toolbox nirs.core.Data (.mat)",
+ "device": "unknown",
+ "licence": "CC0-1.0",
+ "size_gb": "",
+ "n_files": "",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/dataverse_10_34894_tmf6j8",
+ "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control"
+}

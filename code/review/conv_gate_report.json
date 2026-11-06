@@ -1,0 +1,46 @@
+{
+ "id": "dataverse_10_34894_tmf6j8",
+ "cid": "doi:10.34894/tmf6j8",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 110,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 109,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 27,
+  "ok": 27,
+  "data_exact": 27,
+  "n_times_ok": 27,
+  "time_equal": 27,
+  "mne_ok": 27
+ },
+ "events": {
+  "expected": 10056,
+  "tsv": 10056,
+  "src_stim_rows": 10056,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 169,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 169,
+ "bytes": 144205762,
+ "subjects": 27,
+ "hours": 13.741,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

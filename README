@@ -74,3 +74,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - events: group names Lag00/Lag01/Lag3Det/Lag3unDet/Lag8 are not defined by the release (see events_note).
 - sub-37: the Lag3Det and Lag3unDet stimulus groups are empty in the source object, so its events.tsv has no Lag 3 events.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/dataverse_10.34894_tmf6j8/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 72.1 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3); declared unit implies median SD 51.4 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3); hbr: declared unit implies median SD 51.9 uM (outside 0.005-50.0 uM); magnitudes ); channel layout CONSISTENT, 0 outlier recordings.

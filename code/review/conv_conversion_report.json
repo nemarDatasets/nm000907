@@ -1,0 +1,1459 @@
+{
+  "id": "dataverse_10_34894_tmf6j8",
+  "cid": "doi:10.34894/tmf6j8",
+  "format": "table",
+  "formats_seen": {
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 27,
+  "recordings": [
+    {
+      "bids": "sub-20/nirs/sub-20_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 12668,
+      "n_times_out": 12668,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 376,
+      "events_out": 376,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12668,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 376,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 376,
+      "events_tsv": 376,
+      "events_max_onset_s": 1604.772,
+      "events_min_onset_s": 9.872,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1621.5,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 14417,
+      "n_times_out": 14417,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 371,
+      "events_out": 371,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14417,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 371,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 371,
+      "events_tsv": 371,
+      "events_max_onset_s": 1830.708,
+      "events_min_onset_s": 9.988,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1845.38,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 15019,
+      "n_times_out": 15019,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 379,
+      "events_out": 379,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15019,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 379,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 379,
+      "events_tsv": 379,
+      "events_max_onset_s": 1907.58,
+      "events_min_onset_s": 6.12,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1922.43,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-23/nirs/sub-23_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 13185,
+      "n_times_out": 13185,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 378,
+      "events_out": 378,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13185,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 378,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 378,
+      "events_tsv": 378,
+      "events_max_onset_s": 1670.71,
+      "events_min_onset_s": 8.52,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1687.68,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 13520,
+      "n_times_out": 13520,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 373,
+      "events_out": 373,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13520,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 373,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 373,
+      "events_tsv": 373,
+      "events_max_onset_s": 1710.53,
+      "events_min_onset_s": 6.46,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1730.56,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16876,
+      "n_times_out": 16876,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 368,
+      "events_out": 368,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16876,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 368,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 368,
+      "events_tsv": 368,
+      "events_max_onset_s": 2140.0,
+      "events_min_onset_s": 8.18,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2160.13,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-26/nirs/sub-26_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 13656,
+      "n_times_out": 13656,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 380,
+      "events_out": 380,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13656,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 380,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 380,
+      "events_tsv": 380,
+      "events_max_onset_s": 1727.95,
+      "events_min_onset_s": 5.62,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1747.97,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-27/nirs/sub-27_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 13651,
+      "n_times_out": 13651,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 375,
+      "events_out": 375,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13651,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 375,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 375,
+      "events_tsv": 375,
+      "events_max_onset_s": 1731.478,
+      "events_min_onset_s": 9.988,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1747.33,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-28/nirs/sub-28_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 13456,
+      "n_times_out": 13456,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 373,
+      "events_out": 373,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13456,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 373,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 373,
+      "events_tsv": 373,
+      "events_max_onset_s": 1706.85,
+      "events_min_onset_s": 4.94,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1722.37,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-33/nirs/sub-33_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 15517,
+      "n_times_out": 15517,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 377,
+      "events_out": 377,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15517,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 377,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 377,
+      "events_tsv": 377,
+      "events_max_onset_s": 1972.66,
+      "events_min_onset_s": 7.8,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1986.18,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-34/nirs/sub-34_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 13662,
+      "n_times_out": 13662,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 381,
+      "events_out": 381,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 13662,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 381,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 381,
+      "events_tsv": 381,
+      "events_max_onset_s": 1728.68,
+      "events_min_onset_s": 9.78,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1748.74,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-35/nirs/sub-35_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 14913,
+      "n_times_out": 14913,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 374,
+      "events_out": 374,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14913,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 374,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 374,
+      "events_tsv": 374,
+      "events_max_onset_s": 1889.78,
+      "events_min_onset_s": 9.92,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1908.86,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-36/nirs/sub-36_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 10941,
+      "n_times_out": 10941,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 327,
+      "events_out": 327,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 10941,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 327,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 327,
+      "events_tsv": 327,
+      "events_max_onset_s": 1386.9,
+      "events_min_onset_s": 4.18,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1400.45,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-37/nirs/sub-37_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 15836,
+      "n_times_out": 15836,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 288,
+      "events_out": 288,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15836,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 288,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 288,
+      "events_tsv": 288,
+      "events_max_onset_s": 2010.47,
+      "events_min_onset_s": 6.9,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2027.01,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-39/nirs/sub-39_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 14822,
+      "n_times_out": 14822,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 378,
+      "events_out": 378,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14822,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 378,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 378,
+      "events_tsv": 378,
+      "events_max_onset_s": 1878.082,
+      "events_min_onset_s": 9.972,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1897.22,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-40/nirs/sub-40_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 21882,
+      "n_times_out": 21882,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 374,
+      "events_out": 374,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 21882,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 374,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 374,
+      "events_tsv": 374,
+      "events_max_onset_s": 2783.27,
+      "events_min_onset_s": 9.94,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2800.9,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-41/nirs/sub-41_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 12915,
+      "n_times_out": 12915,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 382,
+      "events_out": 382,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12915,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 382,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 382,
+      "events_tsv": 382,
+      "events_max_onset_s": 1638.96,
+      "events_min_onset_s": 5.48,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1653.12,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-42/nirs/sub-42_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 14063,
+      "n_times_out": 14063,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 382,
+      "events_out": 382,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14063,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 382,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 382,
+      "events_tsv": 382,
+      "events_max_onset_s": 1786.5,
+      "events_min_onset_s": 5.46,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1800.06,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-43/nirs/sub-43_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 12601,
+      "n_times_out": 12601,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 382,
+      "events_out": 382,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12601,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 382,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 382,
+      "events_tsv": 382,
+      "events_max_onset_s": 1597.5,
+      "events_min_onset_s": 6.04,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1612.93,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-44/nirs/sub-44_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 11584,
+      "n_times_out": 11584,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 383,
+      "events_out": 383,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 11584,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 383,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 383,
+      "events_tsv": 383,
+      "events_max_onset_s": 1470.16,
+      "events_min_onset_s": 5.88,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1482.75,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-45/nirs/sub-45_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 11724,
+      "n_times_out": 11724,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 384,
+      "events_out": 384,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 11724,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 384,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 384,
+      "events_tsv": 384,
+      "events_max_onset_s": 1486.6,
+      "events_min_onset_s": 6.52,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1500.67,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-46/nirs/sub-46_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 14208,
+      "n_times_out": 14208,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 383,
+      "events_out": 383,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14208,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 383,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 383,
+      "events_tsv": 383,
+      "events_max_onset_s": 1804.668,
+      "events_min_onset_s": 9.948,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1818.62,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-47/nirs/sub-47_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 19469,
+      "n_times_out": 19469,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 377,
+      "events_out": 377,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 19469,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 377,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 377,
+      "events_tsv": 377,
+      "events_max_onset_s": 2472.46,
+      "events_min_onset_s": 8.46,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2492.03,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-48/nirs/sub-48_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 12746,
+      "n_times_out": 12746,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 380,
+      "events_out": 380,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12746,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 380,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 380,
+      "events_tsv": 380,
+      "events_max_onset_s": 1611.4,
+      "events_min_onset_s": 8.02,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1631.49,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-49/nirs/sub-49_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 14975,
+      "n_times_out": 14975,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 378,
+      "events_out": 378,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 14975,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 378,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 378,
+      "events_tsv": 378,
+      "events_max_onset_s": 1903.09,
+      "events_min_onset_s": 9.94,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1916.8,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-51/nirs/sub-51_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 15353,
+      "n_times_out": 15353,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 374,
+      "events_out": 374,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 15353,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 374,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 374,
+      "events_tsv": 374,
+      "events_max_onset_s": 1951.5,
+      "events_min_onset_s": 8.06,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1965.18,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    },
+    {
+      "bids": "sub-53/nirs/sub-53_task-attentionalblink_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 12818,
+      "n_times_out": 12818,
+      "n_ch_src": 44,
+      "n_ch_out": 44,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 379,
+      "events_out": 379,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 12818,
+      "mne_n_ch": 44,
+      "notes": [
+        "hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr)",
+        "optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm)",
+        "hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data)"
+      ],
+      "events_stats": {
+        "raw_rows": 379,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 379,
+      "events_tsv": 379,
+      "events_max_onset_s": 1624.82,
+      "events_min_onset_s": 8.72,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 1640.7,
+      "pos_dim": 3,
+      "n_channels": 44,
+      "types": {
+        "NIRSCWHBO": 22,
+        "NIRSCWHBR": 22
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 27
+  },
+  "subjects": 27,
+  "subjects_census": "unknown",
+  "subjects_expected": 27,
+  "events_beyond_recording_ok": [],
+  "hours": 13.741,
+  "n_ok": 27,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 28.6,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760.0,
+        850.0
+      ],
+      "confidence": "paper"
+    },
+    "hb_unit": {
+      "value": "uM",
+      "confidence": "software-convention"
+    },
+    "sampling_frequency": {
+      "value": 7.8125,
+      "confidence": "derived-from-data"
+    },
+    "device": {
+      "value": "NIRx NIRScout (NIRStar software)",
+      "confidence": "paper"
+    },
+    "channel_kinds": {
+      "value": "HbO and HbR changes (22 source-detector pairs x 2), SNIRF dataType 99999 with dataTypeLabel HbO/HbR",
+      "confidence": "stated"
+    },
+    "layout": {
+      "value": "optode positions from probe.optodes_registered (NIRS toolbox registration to a head model), mm",
+      "confidence": "stated"
+    }
+  }
+}
