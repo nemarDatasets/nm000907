@@ -1,0 +1,12 @@
+{
+  "id": "dataverse_10_34894_tmf6j8",
+  "cid": "doi:10.34894/tmf6j8",
+  "format": "table",
+  "n_selected": 27,
+  "n_ok": 27,
+  "n_fail": 0,
+  "subjects": 27,
+  "hours": 13.741,
+  "rt_all": true,
+  "converter_commit": "546deb190c"
+}
