@@ -1,0 +1,46 @@
+# Plain text of the repository record: Nijmeijer, Saskia (first author) (2022). Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control. https://doi.org/10.34894/tmf6j8
+# Source of this copy: https://api.datacite.org/dois/10.34894%2FTMF6J8 (1.1), retrieved 2026-11-08T15:47:12Z; source sha256 2bf28ad44da867e8605a584f0e5a86f289e3f36b12c05b0a1d29d105a1d6496d.
+# Licence of this copy: CC0 (https://creativecommons.org/publicdomain/zero/1.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control
+
+Creators: Nijmeijer, Saskia
+
+Publisher: DataverseNL; publication year 2022; DOI 10.34894/tmf6j8; version 1.1
+
+## record > rights
+
+Rights:  info:eu-repo/semantics/openAccess
+
+Rights: Creative Commons Zero v1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+## record > description (Abstract)
+
+Individuals speaking multiple language have been asserted to have a cognitive advantage, perhaps specifically in the domain of selective attention, although this claim has recently been challenged. The diversity of multilingual experiences and use seems of great importance here, and suggestions have been made that advantages especially emerge for individuals with higher ‘multilingual load’, referring to language experience and use factors including duration of multilingualism, number of languages mastered, and use of multiple languages in daily life. We captured multilingual language diversity using a language entropy measure, which encompasses several language use factors into one metric. We related individual differences in language entropy to selective attention as measured with an attentional blink (AB) task in 53 diverse multilingual individuals. During task performance, brain activity in the lateral prefrontal cortex was measured using fNIRS. We found no support for the claim that language diversity, or other individual factors related to language experience and use, influence AB magnitude. However, relations with T1 identification accuracy were observed and brain activity in the DLPFC during the attentional blink task also related to higher language diversity, jointly suggesting that language diversity may promote alertness and attention. This study is the first to relate simultaneous behavioral and brain attentional blink data to the language entropy measure.
+
+This is a dataset of 55 multilingual students, all of whom were enrolled in the English track of the psychology undergraduate degree program of the University of Groningen in the Netherlands. The dataset contains demographic information, and data on language use, experience, background and self-rated proficiency (assessed using a slightly modified version of the German LEAP-Q). Furthermore, there is data on language switching behavior, assessed using the Bilingual Switching Questionnaire. In addition to the self-reported language proficiency collected by means of the LEAP-Q questionnaires, objective language proficiency was assessed using the LexTALE language proficiency test. Participants have performed an attentional blink (AB) task as a measure of selective attention. In addition to questionnaire and task data, brain activity during performance of the AB task was measured using Functional Near-Infrared Spectroscopy (fNIRS). fNIRS is a non-invasive technique that measures the level of oxygenated- and de-oxygenated hemoglobin in the cerebral blood flow.
+
+## record > description (Other)
+
+This is a dataset of 55 multilingual students, all of whom were enrolled in the English track of the psychology undergraduate degree program of the University of Groningen in the Netherlands. The dataset contains demographic information, and data on language use, experience, background and self-rated proficiency (assessed using a slightly modified version of the German LEAP-Q). Furthermore, there is data on language switching behavior, assessed using the Bilingual Switching Questionnaire. In addition to the self-reported language proficiency collected by means of the LEAP-Q questionnaires, objective language proficiency was assessed using the LexTALE language proficiency test. Participants have performed an attentional blink (AB) task as a measure of selective attention. In addition to questionnaire and task data, brain activity during performance of the AB task was measured using Functional Near-Infrared Spectroscopy (fNIRS). fNIRS is a non-invasive technique that measures the level of oxygenated- and de-oxygenated hemoglobin in the cerebral blood flow. The dataset contains the preprocessed fNIRS data (hemoglobin & oxyhemoglobin data). Initial processing of the fNIRS data signal was done using the NIRS toolbox (Brain AnalyzIR; available at: https://github.com/huppertt/nirs-toolbox).
+
+## record > subjects
+
+Subject: Medicine, Health and Life Sciences
+
+Subject: Social Sciences
+
+Subject: multilingualism
+
+Subject: attentional blink
+
+Subject: fNIRS
+
+Subject: rapid serial visual presentation task
+
+Subject: language entropy
+
+Subject: attention

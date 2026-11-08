@@ -1,0 +1,102 @@
+{
+ "nm": "nm000907",
+ "written_utc": "2026-11-08T17:05:27Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000907",
+  "branch": "main",
+  "sha": "081e16e29dfe99b8426a46640e4b407e3002fd69",
+  "commit_date": "2026-11-06T00:17:16+00:00",
+  "commit_subject": "1.0.1: add sourcedata/ (original release, 5 files), code/ (conversion code 546deb190c, review, gate), code/qc/ (units, channels)",
+  "cloned_utc": "2026-11-08T15:52:31Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.34894/TMF6J8",
+  "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.34894%2FTMF6J8",
+  "indexed_text": "text/nm000907__9.txt",
+  "kind": "repository-record",
+  "first_author": "Nijmeijer, Saskia",
+  "year": 2022,
+  "licence_of_this_copy": "info:eu-repo/semantics/openAccess; https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "plain_text": "text/nm000907.txt",
+  "meta": "text/nm000907.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "DataverseNL 'Replication Data for: Attending multiple languages' (record and landing page; the PsyArXiv preprint was not fetched)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.34894/TMF6J8 and doi 10.31234/osf.io/kuv7f",
+    "quote": "This is a dataset of 55 multilingual students, all of whom were enrolled in the English track of the psychology undergraduate degree program of the University of Groningen",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.34894%2FTMF6J8 [repository record (DataCite / repository API); paper doi:10.34894/TMF6J8; record > description (Abstract), paragraph 6 of text/nm000907__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "55 students in the dataset",
+    "deposit": "27 sub-* folders"
+   },
+   {
+    "what": "authors",
+    "paper": "Nijmeijer, Saskia",
+    "deposit": "Authors: Nijmeijer, Saskia"
+   }
+  ],
+  "note": "facts from the repository record only; k=1 is the same record's landing page"
+ },
+ "fields": [
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 27,
+    "file": "sub-* folders (27); participants.tsv rows 27"
+   },
+   "paper": {
+    "value": 55,
+    "quote": "This is a dataset of 55 multilingual students, all of whom were enrolled in the English track of the psychology undergraduate degree program",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.34894%2FTMF6J8 [repository record (DataCite / repository API); paper doi:10.34894/TMF6J8; record > description (Abstract), paragraph 6 of text/nm000907__9.txt]"
+   },
+   "verdict": "disagree",
+   "note": "dataset of 55 students (behaviour, language use); the release has fNIRS for 27"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "This is a dataset of 55 multilingual students, all of whom were enrolled in the English track of the psychology undergraduate degree program",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.34894%2FTMF6J8 [repository record (DataCite / repository API); paper doi:10.34894/TMF6J8; record > description (Abstract), paragraph 6 of text/nm000907__9.txt]"
+   },
+   "verdict": "fill",
+   "note": "multilingual undergraduate students"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "Prefrontal fNIRS during an attentional blink task in multilingual students (Nijmeijer et al. 2022)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC0",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

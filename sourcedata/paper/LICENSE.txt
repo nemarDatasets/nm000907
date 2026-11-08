@@ -1,0 +1,6 @@
+Repository record: Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control
+DOI: https://doi.org/10.34894/tmf6j8
+Journal / year: n/a 2022
+File: 10.34894_tmf6j8.txt: plain text of the copy at https://api.datacite.org/dois/10.34894%2FTMF6J8 (1.1); spans flagged by the privacy screen replaced by "[screened]".
+Text licence: CC0 (https://creativecommons.org/publicdomain/zero/1.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000907.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:47:12Z.
+Please cite the repository record; the licence terms above apply to these files.

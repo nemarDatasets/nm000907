@@ -80,3 +80,18 @@ Acquisition facts that the recording files do not state, with where each value c
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (hbo: declared unit implies median SD 72.1 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3); declared unit implies median SD 51.4 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3); hbr: declared unit implies median SD 51.9 uM (outside 0.005-50.0 uM); magnitudes ); channel layout CONSISTENT, 0 outlier recordings.
+
+## Paper and verification
+
+- Repository record: Nijmeijer, Saskia (first author) (2022). Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control. https://doi.org/10.34894/tmf6j8
+- Association with this dataset: no-paper (data statement: DataverseNL 'Replication Data for: Attending multiple languages' (record and landing page; the PsyArXiv preprint was not fetched) / deposit Refe [...]; N: 55 students in the dataset / deposit 27 sub-* folders; authors: Nijmeijer, Saskia / deposit Authors: Nijmeijer, Saskia).
+- Checked against this deposit at commit 081e16e29dfe (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.34894_tmf6j8.txt (CC0; see sourcedata/paper/LICENSE.txt).
+- Agrees (0): none of the checked facts.
+- Filled in from the repository record (0): no BIDS metadata field.
+- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): participants.population (adults).
+- Disagrees (1): participants.n: deposit 27, repository record 55. The data were kept; see Known issues.
+
+## Known issues
+
+- Paper/report check, participants.n: the repository record states 55 (doi:10.34894/TMF6J8, record > description (Abstract), paragraph 6); the deposited data show 27 (match note: dataset of 55 students (behaviour, language use); the release has fNIRS for 27). The data were kept as released (raw data are the reference).

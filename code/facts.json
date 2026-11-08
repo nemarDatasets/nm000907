@@ -42,6 +42,20 @@
       "confidence": "stated",
       "source": "probe.optodes_registered table of each object (Name Source-0001.., Detector-0001.., X/Y/Z, Units mm)",
       "quote": "Source-0001 -25.64 99.10 -7.40 Source mm"
+    },
+    "participants.n": {
+      "value": 55,
+      "confidence": "stated",
+      "source": "repository record doi:10.34894/TMF6J8, record > description (Abstract), paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "This is a dataset of 55 multilingual students, all of whom were enrolled in the English track of the psychology undergraduate degree program",
+      "note": "paper/report match verdict disagree: the deposited data show 27; the data were kept (dataset of 55 students (behaviour, language use); the release has fNIRS for 27)"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "stated",
+      "source": "repository record doi:10.34894/TMF6J8, record > description (Abstract), paragraph 6 (paper/report match 2026-11-08)",
+      "quote": "This is a dataset of 55 multilingual students, all of whom were enrolled in the English track of the psychology undergraduate degree program",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (multilingual undergraduate students)"
     }
   },
   "confidence_classes": {
