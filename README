@@ -85,7 +85,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - Repository record: Nijmeijer, Saskia (first author) (2022). Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control. https://doi.org/10.34894/tmf6j8
 - Association with this dataset: no-paper (data statement: DataverseNL 'Replication Data for: Attending multiple languages' (record and landing page; the PsyArXiv preprint was not fetched) / deposit Refe [...]; N: 55 students in the dataset / deposit 27 sub-* folders; authors: Nijmeijer, Saskia / deposit Authors: Nijmeijer, Saskia).
-- Checked against this deposit at commit 081e16e29dfe (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 081e16e29dfe (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.34894_tmf6j8.txt (CC0; see sourcedata/paper/LICENSE.txt).
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
