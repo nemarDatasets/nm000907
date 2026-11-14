@@ -1,3 +1,7 @@
+1.0.5
+  - Name changed to "Prefrontal fNIRS during an attentional blink task in multilingual students (Nijmeijer 2022)" (was "Prefrontal fNIRS during an attentional blink task in multilingual students (Nijmeijer et al. 2022)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.4
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
