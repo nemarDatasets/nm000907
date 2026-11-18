@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS during an attentional blink task in multilingual students (Nijmeijer 2022)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 27 multilingual university students performing an attentional blink task. The data are depositor-processed hemoglobin concentration changes (HbO and HbR), converted to BIDS-NIRS with SNIRF files. The data accompany a study of how individual multilingual language use relates to attentional control.",
-  "methods_description": "Continuous hemodynamic data were recorded with a NIRx NIRScout system (8 sources, 8 detectors, 760 and 850 nm, about 7.8 Hz sampling) placed over prefrontal cortex. Hemoglobin changes were computed by the authors with the NIRS toolbox using the modified Beer-Lambert law with a partial path length correction of 0.1.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 27 multilingual university students performing an attentional blink task. The data are hemoglobin concentration changes (HbO and HbR) that the original authors computed with the NIRS toolbox, and they are converted here to BIDS-NIRS (SNIRF). The study examines how individual multilingual language use relates to attentional control.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system and NIRStar software, using 8 sources and 8 detectors (760 and 850 nm) in a textile cap, which gave 22 channels per chromophore over the prefrontal cortex at about 7.8 Hz. Optical density was converted to oxy- and deoxy-hemoglobin changes with the modified Beer-Lambert law (partial path length correction 0.1) in the NIRS toolbox.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -79,5 +79,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "20acecb9025f24c2d3d8b1fc7e83ae264bfde1014c5fc420e191d666f334a92e"
+  "source_hash": "a761f1dace4726f83c248927d899eb1e2bc4e2bf6a994b8da403274968f1bc54"
 }
