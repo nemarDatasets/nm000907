@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Prefrontal fNIRS during an attentional blink task in multilingual students (Nijmeijer 2022)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 27 multilingual university students performing an attentional blink task. The data are hemoglobin concentration changes (HbO and HbR) that the original authors computed with the NIRS toolbox, and they are converted here to BIDS-NIRS (SNIRF). The study examines how individual multilingual language use relates to attentional control.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system and NIRStar software, using 8 sources and 8 detectors (760 and 850 nm) in a textile cap, which gave 22 channels per chromophore over the prefrontal cortex at about 7.8 Hz. Optical density was converted to oxy- and deoxy-hemoglobin changes with the modified Beer-Lambert law (partial path length correction 0.1) in the NIRS toolbox.",
+  "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control (fNIRS)",
+  "description": "Hemoglobin concentration changes (oxy-Hb and deoxy-Hb) recorded with fNIRS during an attentional blink task in 27 participants. The data are the replication data for a study of how individual multilingual language use relates to attentional control. They were processed by the original authors with the NIRS toolbox using the modified Beer-Lambert law and are converted here to BIDS-NIRS in SNIRF format.",
+  "methods_description": "Continuous fNIRS was recorded with a NIRx NIRScout system and NIRStar software, using 8 sources and 8 detectors (760 and 850 nm) in a textile cap, which gave 22 source-detector channels per hemoglobin type. The sampling rate was about 7.8 Hz. Raw intensities were converted to optical density and then to HbO and HbR changes with the modified Beer-Lambert law (partial path length correction 0.1).",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,19 +21,26 @@
       "term": "fNIRS"
     },
     {
-      "term": "attentional blink"
-    },
-    {
       "term": "multilingualism"
     },
     {
       "term": "attentional control"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "attentional blink"
     },
     {
       "term": "hemoglobin"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Multilingualism",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019303"
     }
   ],
   "related_identifiers": [
@@ -77,7 +84,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "a761f1dace4726f83c248927d899eb1e2bc4e2bf6a994b8da403274968f1bc54"
+  "source_hash": "40644e9bc689ffc56362121e6e44232fb14330599db2593c7ec04c875c99d96b"
 }
