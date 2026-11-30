@@ -1,3 +1,9 @@
+1.0.10 2026-11-30
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
+
 1.0.9
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
