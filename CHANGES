@@ -1,3 +1,7 @@
+1.0.11 2026-12-01
+  - Removed 3 document/image files flagged by the identifier screen (QC plots and/or paper PDF under code/qc/ or sourcedata/paper/); the paper remains cited by DOI. No recording data file changed.
+  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+
 1.0.10 2026-11-30
   - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
   - sourcedata/README: heading no longer calls this copy private.
