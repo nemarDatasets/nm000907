@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control (fNIRS)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of the replication data for a study on how individual multilingual language use relates to attentional control. It contains processed oxygenated and deoxygenated hemoglobin changes from 27 participants performing an attentional blink task, recorded with a NIRx NIRScout system. The hemoglobin signals were computed by the original authors with the NIRS toolbox using the modified Beer-Lambert law.",
-  "methods_description": "Continuous hemodynamic data were recorded with a NIRx NIRScout system and NIRStar software, using 8 sources and 8 detectors (22 source-detector pairs) with dual wavelengths (760 and 850 nm) in a textile cap. Sampling rate was 7.8125 Hz. The depositors converted optical density to HbO and HbR changes with the modified Beer-Lambert law (partial path length correction 0.1) in the NIRS toolbox.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of the replication data for a study on how individual multilingual language use relates to attentional control. It contains processed oxygenated and deoxygenated hemoglobin concentration changes from 27 participants performing an attentional blink task, recorded with a NIRx NIRScout system. The hemoglobin changes were computed by the original authors with the NIRS toolbox using the modified Beer-Lambert law.",
+  "methods_description": "fNIRS was recorded with a NIRScout system and NIRStar software, using 8 sources and 8 detectors at 760 and 850 nm in a textile cap (22 source-detector pairs). The sampling rate was 7.8125 Hz. Hemoglobin changes were computed with the modified Beer-Lambert law with a partial path length correction of 0.1, using the NIRS toolbox.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,12 +33,10 @@
       "term": "hemoglobin"
     },
     {
-      "term": "Multilingualism"
+      "term": "Near-infrared spectroscopy"
     },
     {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "term": "Multilingualism"
     }
   ],
   "related_identifiers": [
@@ -77,7 +75,6 @@
     ".json",
     ".mat",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -85,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cb8b98032f04a8d28ec2cd9a17364ed8f0a98868f14f80f898a5007baa15ae21"
+  "source_hash": "72da05eaf2fb62ff69360eea122dbde77264199f8a5ccf04673740657513cc9f"
 }
