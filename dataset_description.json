@@ -1,5 +1,5 @@
 {
-  "Name": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control (fNIRS)",
+  "Name": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -24,12 +24,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.34894/TMF6J8",
+      "DOI": "10.34894/TMF6J8",
       "URL": "https://doi.org/10.34894/TMF6J8"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.31234/osf.io/kuv7f).",
-  "Version": "1.0.11",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "Ethics committee of the faculty of Behavioral and Social Sciences of the University of Groningen"
   ]

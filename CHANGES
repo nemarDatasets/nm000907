@@ -1,3 +1,16 @@
+1.0.12 2026-12-02
+  - aligned dataset Name with source metadata title.
+  - aligned README H1 title with dataset Name.
+  - normalized SourceDatasets DOI to bare identifier.
+  - removed 1 auxiliary document/image/debris file(s).
+  - added README citation section.
+  - generated factual overview section from dataset metadata.
+  - added conditional licence and ethics status section.
+  - added factual at-a-glance summary.
+  - updated sourcedata provenance note in README.
+  - updated sourcedata provenance note in sourcedata/README.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-12-01
   - Removed 3 document/image files flagged by the identifier screen (QC plots and/or paper PDF under code/qc/ or sourcedata/paper/); the paper remains cited by DOI. No recording data file changed.
   - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
