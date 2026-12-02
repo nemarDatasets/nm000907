@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control (fNIRS)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of the replication data for a study on how individual multilingual language use relates to attentional control. It contains processed oxygenated and deoxygenated hemoglobin concentration changes from 27 participants performing an attentional blink task, recorded with a NIRx NIRScout system. The hemoglobin changes were computed by the original authors with the NIRS toolbox using the modified Beer-Lambert law.",
-  "methods_description": "fNIRS was recorded with a NIRScout system and NIRStar software, using 8 sources and 8 detectors at 760 and 850 nm in a textile cap (22 source-detector pairs). The sampling rate was 7.8125 Hz. Hemoglobin changes were computed with the modified Beer-Lambert law with a partial path length correction of 0.1, using the NIRS toolbox.",
+  "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control",
+  "description": "This dataset contains fNIRS recordings from 27 participants performing an attentional blink task, collected to examine how individual multilingual language use relates to attentional control. The files are a BIDS-NIRS conversion of the depositor's processed release, containing oxygenated and deoxygenated hemoglobin concentration changes (SNIRF format) rather than raw intensities. It is the replication data for a study of multilingual language use and attentional control.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system using 16 optodes (8 sources, 8 detectors) at 760 and 850 nm in a textile cap, sampled at 7.8125 Hz. Hemoglobin changes were computed with the NIRS toolbox using the modified Beer-Lambert law with a partial path length correction of 0.1.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,22 +21,19 @@
       "term": "fNIRS"
     },
     {
+      "term": "attentional blink"
+    },
+    {
       "term": "multilingualism"
     },
     {
       "term": "attentional control"
     },
     {
-      "term": "attentional blink"
-    },
-    {
       "term": "hemoglobin"
     },
     {
-      "term": "Near-infrared spectroscopy"
-    },
-    {
-      "term": "Multilingualism"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -70,7 +67,6 @@
     "272 MB (32 files)"
   ],
   "formats": [
-    ".34894_tmf6j8/DL_DONE",
     ".csv",
     ".json",
     ".mat",
@@ -82,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "72da05eaf2fb62ff69360eea122dbde77264199f8a5ccf04673740657513cc9f"
+  "source_hash": "fe205838dcad863f995a302379e13ce030edb07356b830815be4179ddf9238a4"
 }
