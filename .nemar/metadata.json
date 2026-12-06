@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control",
-  "description": "This dataset contains fNIRS recordings from 27 participants performing an attentional blink task, collected to examine how individual multilingual language use relates to attentional control. The files are a BIDS-NIRS conversion of the depositor's processed release, containing oxygenated and deoxygenated hemoglobin concentration changes (SNIRF format) rather than raw intensities. It is the replication data for a study of multilingual language use and attentional control.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system using 16 optodes (8 sources, 8 detectors) at 760 and 850 nm in a textile cap, sampled at 7.8125 Hz. Hemoglobin changes were computed with the NIRS toolbox using the modified Beer-Lambert law with a partial path length correction of 0.1.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing an attentional blink task. It accompanies a study of how individual multilingual language use relates to attentional control. The BIDS-NIRS derivative release holds oxygenated and deoxygenated hemoglobin concentration changes, computed by the original authors, converted to SNIRF.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system using 16 optodes (8 sources, 8 detectors) at 760 and 850 nm in a textile cap. Hemoglobin changes were computed with the NIRS toolbox using the modified Beer-Lambert law with a partial path length correction of 0.1. The sampling rate was 7.8125 Hz.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,7 +33,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "SNIRF"
+      "term": "Multilingualism"
     }
   ],
   "related_identifiers": [
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fe205838dcad863f995a302379e13ce030edb07356b830815be4179ddf9238a4"
+  "source_hash": "113ea1a22220111970feda92a55a162d3d4037eff9799b388d204b702b3d45b2"
 }
