@@ -41,7 +41,7 @@ Nijmeijer, Saskia. "Replication Data for: Attending multiple languages: the rela
 - Recordings converted: 27 of 27 selected (table files in the release); subjects: 27; total duration: 13.741 h.
 - fNIRS recording files found by the census, by format: {}. Only the table files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'csv': 2, '': 1}. They stay available from the source repository.
-- Not converted: data_share.csv (per-participant questionnaire, language-use and behavioural scores; semicolon-separated; header plus 53 participant rows) and metadata_behavioral_data.csv (its variable descriptions); they stay in the source release. The object description field (the authors' local folder path) and the probe head-mesh are not carried.
+- Not converted: data_share.csv (per-participant questionnaire, language-use and behavioural scores; semicolon-separated; header plus 27 participant rows) and metadata_behavioral_data.csv (its variable descriptions); they stay in the source release. The object description field (the authors' local folder path) and the probe head-mesh are not carried.
 - Tasks (BIDS task labels): attentionalblink.
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 594, 'NIRSCWHBR': 594}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
 
@@ -49,7 +49,7 @@ Nijmeijer, Saskia. "Replication Data for: Attending multiple languages: the rela
 
 - participants.tsv lists the 27 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
 - Per-participant demographic, language-use and behavioural data of the 53 analysed participants (codes AB_<n>; BIDS sub-<n> = AB_<n>) are in data_share.csv of the source release (semicolon-separated; variables explained in metadata_behavioral_data.csv); 26 of the 27 fNIRS subjects have a row there, sub-37 has none. They are not merged into participants.tsv.
-- Paper (Nijmeijer et al. 2022, PsyArXiv doi:10.31234/osf.io/kuv7f): "Due to technical issues, fNIRS was only recorded for a subset of the participants (n=27)."; "The remaining 53 participants (33 females, 20 males) were 20.6 (SD = 2.06) year old on average, with an age range of 18 to 29." (paper values; they describe the full behavioural sample).
+- Paper (Nijmeijer et al. 2022, PsyArXiv doi:10.31234/osf.io/kuv7f): "Due to technical issues, fNIRS was only recorded for a subset of the participants (n=27)."; "The remaining 27 participants (33 females, 20 males) were 20.6 (SD = 2.06) year old on average, with an age range of 18 to 29." (paper values; they describe the full behavioural sample).
 
 ## Conversion
 

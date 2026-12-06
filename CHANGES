@@ -1,3 +1,11 @@
+1.0.13 2026-12-06
+  - dated 10 undated CHANGES entr(y/ies) from the git history.
+  - version and CHANGES history refreshed; release re-verified (validator, identifier screen, licence check, CI) with no data change.
+  - reworded 1 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - README reconciled with the tree (participants: README said 53, tree has 27; participants: README said 53, tree has 27).
+  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-12-02
   - aligned dataset Name with source metadata title.
   - aligned README H1 title with dataset Name.
@@ -21,42 +29,42 @@
   - No data file changed.
   - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
 
-1.0.9
+1.0.9 2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.8
+1.0.8 2026-11-18
   - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC0-1.0 text).
 
-1.0.7
+1.0.7 2026-11-18
   - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
-1.0.6
+1.0.6 2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.5
-  - Name changed to "Prefrontal fNIRS during an attentional blink task in multilingual students (Nijmeijer 2022)" (was "Prefrontal fNIRS during an attentional blink task in multilingual students (Nijmeijer et al. 2022)")
+1.0.5 2026-11-14
+  - Intermediate title in an earlier revision, since superseded by the current Name: Prefrontal fNIRS during an attentional blink task in multilingual students (Nijmeijer 2022).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
-1.0.4
+1.0.4 2026-11-13
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.3
+1.0.3 2026-11-11
   - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (61 text file(s), checked against its MANIFEST.sha256 and the montage QA).
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
-1.0.2
+1.0.2 2026-11-08
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 081e16e29dfe; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.34894_tmf6j8.txt, LICENSE.txt (CC0).
   - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
   - code/facts.json: facts from the paper/report appended with their provenance.
 
-1.0.1
+1.0.1 2026-11-06
   - sourcedata/ added: the original release files exactly as downloaded (5 files, 141,032,302 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 546deb190c, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check FLAG (hbo: declared unit implies median SD 72.1 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3); declared unit implies median SD 51.4 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3); hbr: declared unit implies median SD 51.9 uM (outside 0.005-50.0 uM); magnitudes ); channel layout CONSISTENT, 0 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
-1.0.0
+1.0.0 2026-11-06
   - Initial private NEMAR copy.

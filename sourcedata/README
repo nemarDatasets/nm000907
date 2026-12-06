@@ -6,7 +6,7 @@
 - Title (repository metadata): Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control
 - Retrieved: n/a by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC0-1.0 (unknown); see LICENCE-source.txt.
-- Files: 5 of 5 original files (141,032,302 of 141,032,302 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 5 of 5 original files (141,032,302 of 141,032,302 bytes), same relative paths as released.
 - Checksums: dataverse_10.34894_tmf6j8/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 5}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 0 files) are not part of the release and are not included.
 
