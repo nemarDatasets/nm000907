@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing an attentional blink task. It accompanies a study of how individual multilingual language use relates to attentional control. The BIDS-NIRS derivative release holds oxygenated and deoxygenated hemoglobin concentration changes, computed by the original authors, converted to SNIRF.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout system using 16 optodes (8 sources, 8 detectors) at 760 and 850 nm in a textile cap. Hemoglobin changes were computed with the NIRS toolbox using the modified Beer-Lambert law with a partial path length correction of 0.1. The sampling rate was 7.8125 Hz.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing an attentional blink task, collected to examine how individual multilingual language use relates to attentional control. It is a BIDS-NIRS (SNIRF) conversion of the depositor's processed release, holding oxygenated and deoxygenated hemoglobin concentration changes rather than raw intensities. It is the replication data for a study of the relationship between multilingual language use and attentional control.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system using 16 optodes (8 sources, 8 detectors) at 760 and 850 nm in a textile cap. Signals were converted to optical density and then to oxy- and deoxy-hemoglobin changes using the modified Beer-Lambert law (partial path length correction 0.1) in the NIRS toolbox. The data were sampled at 7.8125 Hz.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,7 +33,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "Multilingualism"
+      "term": "bilingualism"
     }
   ],
   "related_identifiers": [
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "113ea1a22220111970feda92a55a162d3d4037eff9799b388d204b702b3d45b2"
+  "source_hash": "6da66a16dab34d85a491f44045a14231c11fc64cb8e117e3503b89fe2ab33dce"
 }
