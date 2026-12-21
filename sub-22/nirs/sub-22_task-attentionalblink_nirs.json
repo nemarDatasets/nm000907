@@ -5,50 +5,5 @@
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 1922.43,
-  "RecordingType": "continuous",
-  "FactsProvenance": {
-    "wavelengths": {
-      "Value": [
-        760.0,
-        850.0
-      ],
-      "Confidence": "paper",
-      "Source": "Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data",
-      "Quote": "In total, 16 optodes (8 sources, 8 detectors) with dual-wavelength (760 and 850 nm) were symmetrically placed in a textile cap",
-      "Note": "hemoglobin-only release: the probe wavelengths are carried for MNE; the data values are not affected"
-    },
-    "hb_unit": {
-      "Value": "uM",
-      "Confidence": "software-convention",
-      "Source": "NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of HbDataLagBlink.mat (DataverseNL doi:10.34894/TMF6J8)",
-      "Quote": "PPF = 5 / 50;   % partial pathlength factor ... % calculates chromophore concentration (uM) ... d_chr(:,:,j) = (d(:,d_idx)*w*iEL') * 1e6;  ||  \"Changes in hemoglobin were computed using the modified Beer-Lambert Law, with a partial path length correction of 0.1. To read the data, the NIRS Toolbox (Brain Analyzir) is necessary\"",
-      "Note": "micromolar changes computed with the toolbox default partial path length factor 0.1 (= DPF 5 x partial volume 1/50), so values are about 50 to 60 times larger than DPF-only micromolar estimates. Data numbers agree: 27 objects, per-channel standard deviations ~24-72 (first object), median |value| 38.4, range -1013 .. 1768 (first object; motion spikes)."
-    },
-    "sampling_frequency": {
-      "Value": 7.8125,
-      "Confidence": "derived-from-data",
-      "Source": "time vector of every nirs.core.Data object in HbDataLagBlink.mat (read with mat-io 1.0.2)",
-      "Quote": "median time step 0.128 s (min 0.128, max 0.128) in all 27 objects -> 7.8125 Hz",
-      "Note": "paper: \"The sampling rate was approximately 7.8 Hz.\""
-    },
-    "device": {
-      "Value": "NIRx NIRScout (NIRStar software)",
-      "Confidence": "paper",
-      "Source": "Nijmeijer et al. 2022, PsyArXiv doi:10.31234/osf.io/kuv7f (Methods)",
-      "Quote": "Continuous hemodynamic data were recorded using the NIRScout imaging system and NIRStar software (NIRx, Berlin, Germany)."
-    },
-    "channel_kinds": {
-      "Value": "HbO and HbR changes (22 source-detector pairs x 2), SNIRF dataType 99999 with dataTypeLabel HbO/HbR",
-      "Confidence": "stated",
-      "Source": "probe.link table of every nirs.core.Data object (type column 'hbo' / 'hbr'; 44 rows, sources 1-8, detectors 1-8)",
-      "Quote": "link: source 1 detector 1 type hbo; source 1 detector 1 type hbr; ... (44 rows)",
-      "Note": "paper: \"On each hemisphere, 11 channels ... covered the dorsolateral prefrontal cortex (DLPFC)\""
-    },
-    "layout": {
-      "Value": "optode positions from probe.optodes_registered (NIRS toolbox registration to a head model), mm",
-      "Confidence": "stated",
-      "Source": "probe.optodes_registered table of each object (Name Source-0001.., Detector-0001.., X/Y/Z, Units mm)",
-      "Quote": "Source-0001 -25.64 99.10 -7.40 Source mm"
-    }
-  }
+  "RecordingType": "continuous"
 }

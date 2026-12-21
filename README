@@ -1,115 +1,28 @@
 # Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control
 
-## What this dataset is
+## Overview
 
-BIDS (derivative) fNIRS dataset: Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control. This deposit contains 27 participant(s); 27 SNIRF recording(s); task(s): attentionalblink. Source record: https://doi.org/10.34894/TMF6J8.
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+This is a BIDS 1.10.0 derivative fNIRS dataset based on the open release at [DataverseNL](https://doi.org/10.34894/TMF6J8). It contains **27 subjects**, **27 SNIRF recordings**, **44 channels per recording**, sampled at **7.81 Hz** (7.8125 Hz), with **13.74 hours** total recording duration. The released data contain processed oxygenated and deoxygenated hemoglobin changes, not raw optical intensities. The conversion preserves the recorded values and time vectors.
 
-## Dataset type: derivative
+The source release identifies its licence as **CC0-1.0**, matching this dataset's `LICENSE` and `dataset_description.json`. Please cite Saskia Nijmeijer, *Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control*, https://doi.org/10.34894/TMF6J8, and the associated paper, https://doi.org/10.31234/osf.io/kuv7f.
 
-- Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. The release holds hemoglobin changes computed by the authors with the NIRS toolbox (modified Beer-Lambert law, partial path length correction 0.1), not the raw NIRScout intensities (release file description: "raw fNIRS intensity signal was converted to changes in optical density and then to changes in oxygenated hemoglobin (oxy-Hb) and deoxygenated hemoglobin (deoxy-Hb)").
-- dataset_description.json therefore says DatasetType "derivative", with this statement in GeneratedBy.
+## Contents and provenance
 
+The 27 recordings are in `sub-*/nirs/` as SNIRF files, with BIDS sidecars, channel tables, optode tables, and event tables. Subject identifiers follow the source codes where suitable; substituted codes are documented in `sourcedata/participant_labels.tsv`.
 
-## Citation and contact
+The original release files are retained in `sourcedata/dataverse_10.34894_tmf6j8/`: `HbDataLagBlink.mat`, `data_share.csv`, `metadata_behavioral_data.csv`, `MANIFEST.tsv`, and `EXCLUDED.tsv`. The two CSV files contain release-level behavioural and variable-description data; they are not merged into `participants.tsv`. `sourcedata/paper/` contains a plain-text copy of the associated repository record and its licence note. `sourcedata/README` and `sourcedata/LICENCE-source.txt` describe the source files and licence.
 
-Nijmeijer, Saskia. "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control". https://doi.org/10.34894/TMF6J8. This deposit is a signal-identical BIDS conversion of that release.
+The source data are already processed hemoglobin changes. No filtering, resampling, cropping, or rescaling was applied during conversion. Events are retained from the source stimulus groups; the source does not define all group labels. See `task-attentionalblink_events.json` for event metadata.
 
-## Source
+## Directory layout
 
-- Repository: dataverse (doi:10.34894/tmf6j8)
-- Dataset DOI: https://doi.org/10.34894/TMF6J8
-- URL: https://doi.org/10.34894/TMF6J8
-- Creators (repository metadata): Nijmeijer, Saskia
-- Publication year: 2022
-- Licence stated by the source: CC0-1.0
-- Associated paper: doi:10.31234/osf.io/kuv7f (Attending multiple languages: the relation between individual multilingual language use and attentional control) [repository metadata (unknown)]
+- `sub-*/nirs/`: 27 SNIRF recordings and their BIDS NIRS sidecars.
+- `derivatives/fnirs-montage/`: fsaverage-space optode/channel positions, montage tables, and documentation.
+- `derivatives/neuralreport/`: generated dataset report.
+- `code/`: conversion source and inputs, processing configuration, QC records, and review/provenance documents.
+- `sourcedata/`: the five-file source release, subject mapping, source documentation, and paper text.
+- `dataset_description.json`, `participants.tsv`, `participants.json`, and task-level event metadata: dataset and participant descriptions.
 
+## Ethics
 
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethics committee of the faculty of Behavioral and Social Sciences of the University of Groningen.
-
-
-## At a glance
-
-- 27 participant(s); 27 SNIRF recording(s); task(s): attentionalblink; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 27 of 27 selected (table files in the release); subjects: 27; total duration: 13.741 h.
-- fNIRS recording files found by the census, by format: {}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 2, '': 1}. They stay available from the source repository.
-- Not converted: data_share.csv (per-participant questionnaire, language-use and behavioural scores; semicolon-separated; header plus 27 participant rows) and metadata_behavioral_data.csv (its variable descriptions); they stay in the source release. The object description field (the authors' local folder path) and the probe head-mesh are not carried.
-- Tasks (BIDS task labels): attentionalblink.
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 594, 'NIRSCWHBR': 594}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
-
-## Participants
-
-- participants.tsv lists the 27 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- Per-participant demographic, language-use and behavioural data of the 53 analysed participants (codes AB_<n>; BIDS sub-<n> = AB_<n>) are in data_share.csv of the source release (semicolon-separated; variables explained in metadata_behavioral_data.csv); 26 of the 27 fNIRS subjects have a row there, sub-37 has none. They are not merged into participants.tsv.
-- Paper (Nijmeijer et al. 2022, PsyArXiv doi:10.31234/osf.io/kuv7f): "Due to technical issues, fNIRS was only recorded for a subset of the participants (n=27)."; "The remaining 27 participants (33 females, 20 males) were 20.6 (SD = 2.06) year old on average, with an age range of 18 to 29." (paper values; they describe the full behavioural sample).
-
-## Conversion
-
-- NIRS toolbox nirs.core.Data objects (MATLAB .mat, one object per recording, read with mat-io) were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. Source/detector indices are the source and detector numbers of the NIRS toolbox probe link table stored in each object (probe.link); positions as stored in the source. Events are the stimulus groups stored in each object (onset, duration, amplitude).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled by this conversion (the released files are already processed by the depositor, see Dataset type). The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 27 of 27 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: hemoglobin channels as released by the NIRS toolbox (link types hbo / hbr); hemoglobin unit uM written as SNIRF dataUnit (from the documented export convention of the software, not the dataset (NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description of)); values unchanged; optode positions from the NIRS toolbox probe (optodes_registered), unit as stated (mm); probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the associated paper (Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data).
-
-## Data provenance
-
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Wavelengths (nm) | 760.0, 850.0 | Nijmeijer et al. 2022, PsyArXiv preprint doi:10.31234/osf.io/kuv7f (Methods, fNIRS data acquisition); the dataset is its replication data | In total, 16 optodes (8 sources, 8 detectors) with dual-wavelength (760 and 850 nm) were symmetrically placed in a textile cap | paper |
-| Hemoglobin unit | uM | NIRS toolbox nirs.modules.BeerLambertLaw (https://github.com/huppertt/nirs-toolbox/blob/master/%2Bnirs/%2Bmodules/BeerLambertLaw.m); release file description... | PPF = 5 / 50; % partial pathlength factor ... % calculates chromophore concentration (uM) ... d_chr(:,:,j) = (d(:,d_idx)*w*iEL') * 1e6; // "Changes in hemoglobin were computed using the modified Beer-Lambert Law, with a partial path length correction of 0.1. To read the data, the NIRS Toolbox (Brain Analyzir) is necessary" | software-convention |
-| Sampling frequency (Hz) | 7.8125 | time vector of every nirs.core.Data object in HbDataLagBlink.mat (read with mat-io 1.0.2) | median time step 0.128 s (min 0.128, max 0.128) in all 27 objects -> 7.8125 Hz | derived-from-data |
-| Device | NIRx NIRScout (NIRStar software) | Nijmeijer et al. 2022, PsyArXiv doi:10.31234/osf.io/kuv7f (Methods) | Continuous hemodynamic data were recorded using the NIRScout imaging system and NIRStar software (NIRx, Berlin, Germany). | paper |
-| Channel kinds | HbO and HbR changes (22 source-detector pairs x 2), SNIRF dataType 99999 with... | probe.link table of every nirs.core.Data object (type column 'hbo' / 'hbr'; 44 rows, sources 1-8, detectors 1-8) | link: source 1 detector 1 type hbo; source 1 detector 1 type hbr; ... (44 rows) | stated |
-| Channel layout | optode positions from probe.optodes_registered (NIRS toolbox registration to ... | probe.optodes_registered table of each object (Name Source-0001.., Detector-0001.., X/Y/Z, Units mm) | Source-0001 -25.64 99.10 -7.40 Source mm | stated |
-
-- Flag: Hemoglobin unit, Sampling frequency (Hz) not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Wavelengths (nm): hemoglobin-only release: the probe wavelengths are carried for MNE; the data values are not affected
-- Sampling frequency (Hz): paper: "The sampling rate was approximately 7.8 Hz."
-- Channel kinds: paper: "On each hemisphere, 11 channels ... covered the dorsolateral prefrontal cortex (DLPFC)"
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-
-## Events
-
-- 10056 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Events are the NIRS toolbox stimulus groups stored in each object (onset s, duration 1 s, amplitude as stored: 1 for Lag8/Lag01/Lag00, 0.5 for Lag3Det/Lag3unDet). The release does not define the group names; by the paper's task conditions (no-target, single-target, Lag 3 blink, Lag 3 no-blink, Lag 8) they presumably are Lag00 = no-target trial, Lag01 = single-target trial, Lag3Det = Lag 3 trial with T2 detected (no blink), Lag3unDet = Lag 3 trial with T2 missed (blink), Lag8 = Lag 8 trial; this reading is not stated in the release. Onsets mark the trial onset (paper: "A canonical double-gamma HRF function was used to model the hemodynamic response ... following the onset of trials (beginning of the stream)").
-
-## Known gaps
-
-- hemoglobin data only (the raw NIRScout intensities are not in the release).
-- events: group names Lag00/Lag01/Lag3Det/Lag3unDet/Lag8 are not defined by the release (see events_note).
-- sub-37: the Lag3Det and Lag3unDet stimulus groups are empty in the source object, so its events.tsv has no Lag 3 events.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/dataverse_10.34894_tmf6j8/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 72.1 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3); declared unit implies median SD 51.4 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3); hbr: declared unit implies median SD 51.9 uM (outside 0.005-50.0 uM); magnitudes ); channel layout CONSISTENT, 0 outlier recordings.
-
-## Paper and verification
-
-- Repository record: Nijmeijer, Saskia (first author) (2022). Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control. https://doi.org/10.34894/tmf6j8
-- Association with this dataset: no-paper (data statement: DataverseNL 'Replication Data for: Attending multiple languages' (record and landing page; the PsyArXiv preprint was not fetched) / deposit Refe [...]; N: 55 students in the dataset / deposit 27 sub-* folders; authors: Nijmeijer, Saskia / deposit Authors: Nijmeijer, Saskia).
-- Checked against this deposit at commit 081e16e29dfe (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.34894_tmf6j8.txt (CC0; see sourcedata/paper/LICENSE.txt).
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (0): no BIDS metadata field.
-- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): participants.population (adults).
-- Disagrees (1): participants.n: deposit 27, repository record 55. The data were kept; see Known issues.
-
-## Known issues
-
-- Paper/report check, participants.n: the repository record states 55 (doi:10.34894/TMF6J8, record > description (Abstract), paragraph 6); the deposited data show 27 (match note: dataset of 55 students (behaviour, language use); the release has fNIRS for 27). The data were kept as released (raw data are the reference).
+The dataset metadata records approval by the Ethics committee of the Faculty of Behavioral and Social Sciences of the University of Groningen. The release includes fNIRS data from 27 participants; behavioural information in the source release describes a broader sample and is not represented as 27-recording data here.

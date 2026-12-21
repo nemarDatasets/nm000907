@@ -179,7 +179,7 @@ def cmd_meta2(argv):
             ddoi = m.get('datacite_doi') or (dois[0] if dois else '')
             if ddoi:
                 try:
-                    m['openalex_dataset'] = openalex_fields(http_json('https://api.openalex.org/works/doi:' + ddoi))
+                    m['openalex_dataset'] = openalex_fields(http_json('https://api.openalex.org<PATH_TO_DATA>s/doi:' + ddoi))
                 except Exception as ex:  # noqa: BLE001
                     m['errors'].append(f'openalex dataset: {ex!r}'[:120])
                 time.sleep(sleep)
@@ -193,14 +193,14 @@ def cmd_meta2(argv):
             w = None
             if pdoi:
                 try:
-                    w = http_json('https://api.openalex.org/works/doi:' + pdoi)
+                    w = http_json('https://api.openalex.org<PATH_TO_DATA>s/doi:' + pdoi)
                     m['paper_src'] = 'paper DOI (gold / DataCite / text)'
                 except Exception as ex:  # noqa: BLE001
                     m['errors'].append(f'openalex paper {pdoi}: {ex!r}'[:120])
                 time.sleep(sleep)
             if w is None and pmc:
                 try:
-                    w = http_json('https://api.openalex.org/works/pmcid:' + pmc[0])
+                    w = http_json('https://api.openalex.org<PATH_TO_DATA>s/pmcid:' + pmc[0])
                     m['paper_src'] = f'PMC id {pmc[0]} (literature harvest)'
                 except Exception as ex:  # noqa: BLE001
                     m['errors'].append(f'openalex pmc {pmc[0]}: {ex!r}'[:120])

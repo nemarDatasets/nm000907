@@ -1,7 +1,7 @@
 {
  "id": "dataverse_10_34894_tmf6j8",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/dataverse_10_34894_tmf6j8/bids",
+ "tree": "<PATH_TO_DATA>",
  "n_recordings": 27,
  "n_read": 27,
  "read_errors": [],

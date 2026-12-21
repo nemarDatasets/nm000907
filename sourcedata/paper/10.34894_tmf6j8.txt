@@ -1,7 +1,7 @@
 # Plain text of the repository record: Nijmeijer, Saskia (first author) (2022). Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control. https://doi.org/10.34894/tmf6j8
 # Source of this copy: https://api.datacite.org/dois/10.34894%2FTMF6J8 (1.1), retrieved 2026-11-08T15:47:12Z; source sha256 2bf28ad44da867e8605a584f0e5a86f289e3f36b12c05b0a1d29d105a1d6496d.
 # Licence of this copy: CC0 (https://creativecommons.org/publicdomain/zero/1.0/); redistribution allowed.
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the project data (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 ## record
 

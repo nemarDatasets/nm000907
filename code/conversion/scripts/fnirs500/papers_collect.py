@@ -1,4 +1,4 @@
-"""fNIRS dataset -> paper linking, collection routes (Voyager Job; stdlib only; polite per-host pacing via common.http).
+"""fNIRS dataset -> paper linking, collection routes (project data; stdlib only; polite per-host pacing via common.http).
 
     python3 papers_collect.py repo      -> R5/papers/r1_repo.jsonl      (route 1: repository metadata + files on disk)
     python3 papers_collect.py reverse   -> R5/papers/r2_reverse.jsonl   (route 2: Europe PMC full text / Crossref
@@ -6,7 +6,7 @@
     python3 papers_collect.py title     -> R5/papers/r3_title.jsonl     (route 3: Crossref + Europe PMC title/author/year)
 
 One JSON line per (cid, reference): {cid, route, kind (doi/pmcid/pmid/url), value, relation, source, evidence}.
-Each route also writes <route>.done with request statistics. HTTP cache: /work/cache, saved as R5/papers/cache/<job>.tar.
+Each route also writes <route>.done with request statistics. HTTP cache: <PATH_TO_DATA>, saved as R5/papers/cache/<job>.tar.
 OpenAlex is NOT called here (shared no-key budget is $0.10/day per IP); candidate DOIs are resolved in papers_link.py
 with free singleton gets.
 """
@@ -513,7 +513,7 @@ def cmd_reverse():
                         relation='mentions dataset id in full text', source='europepmc-fulltext', query=s, hitcount=hc,
                         paper=rec, evidence=f'Europe PMC full-text search {q} (hitCount {hc})')
         for doi in side.get('dataset_dois') or []:
-            st, js, _ = jget('https://api.crossref.org/works?rows=50&mailto=' + MAILTO + '&filter=relation.object:' + urllib.parse.quote(doi, safe=''))
+            st, js, _ = jget('https://api.crossref.org<PATH_TO_DATA>s?rows=50&mailto=' + MAILTO + '&filter=relation.object:' + urllib.parse.quote(doi, safe=''))
             for it in ((js or {}).get('message') or {}).get('items') or []:
                 rel = it.get('relation') or {}
                 rtypes = [k for k, v in rel.items() if any(clean_doi(x.get('id')) == doi for x in v)]
@@ -548,7 +548,7 @@ def cmd_title():
         except (TypeError, ValueError):
             y = None
         sn = first_surnames(r)
-        base = 'https://api.crossref.org/works?rows=8&mailto=' + MAILTO + '&select=DOI,title,author,issued,type,container-title,relation'
+        base = 'https://api.crossref.org<PATH_TO_DATA>s?rows=8&mailto=' + MAILTO + '&select=DOI,title,author,issued,type,container-title,relation'
         qs = []
         tq = urllib.parse.quote(title[:300])
         flt = ''

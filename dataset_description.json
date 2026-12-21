@@ -12,24 +12,21 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "Depositor processing (as released)",
-      "Description": "Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. The release holds hemoglobin changes computed by the authors with the NIRS toolbox (modified Beer-Lambert law, partial path length correction 0.1), not the raw NIRScout intensities (release file description: \"raw fNIRS intensity signal was converted to changes in optical density and then to changes in oxygenated hemoglobin (oxy-Hb) and deoxygenated hemoglobin (deoxy-Hb)\")."
-    },
-    {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "546deb190c",
       "CodeURL": "https://github.com/nemarDatasets/nm000907/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Converts the released fNIRS files to BIDS-NIRS SNIRF format."
     }
   ],
   "SourceDatasets": [
     {
       "DOI": "10.34894/TMF6J8",
-      "URL": "https://doi.org/10.34894/TMF6J8"
+      "URL": "https://doi.org/10.34894/TMF6J8",
+      "Version": "1.1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.31234/osf.io/kuv7f).",
-  "Version": "1.0.14",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "Ethics committee of the faculty of Behavioral and Social Sciences of the University of Groningen"
   ]

@@ -1,9 +1,9 @@
 # Review packet: dataverse_10_34894_tmf6j8
 
 - cid: doi:10.34894/tmf6j8 | family: NIRS-toolbox nirs.core.Data (.mat) | census format: NIRS-toolbox nirs.core.Data (.mat) | device: unknown | licence: CC0-1.0 | census hours  | census participants 
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/dataverse_10_34894_tmf6j8/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/546deb190c/scripts/fnirs_bids (commit 546deb190c)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/546deb190c/scripts/fnirs_bids/configs/dataverse_10_34894_tmf6j8.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit 546deb190c)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json
@@ -111,10 +111,10 @@
       "Description": "Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. The release holds hemoglobin changes computed by the authors with the NIRS toolbox (modified Beer-Lambert law, partial path length correction 0.1), not the raw NIRScout intensities (release file description: \"raw fNIRS intensity signal was converted to changes in optical density and then to changes in oxygenated hemoglobin (oxy-Hb) and deoxygenated hemoglobin (deoxy-Hb)\")."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (project data, scripts/fnirs_bids)",
       "Version": "546deb190c",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/project data/project data/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a project data copy"
     }
   ],
   "SourceDatasets": [
@@ -172,7 +172,7 @@ sub-53
 ```
 # Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control (fNIRS)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+project data copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Dataset type: derivative
 

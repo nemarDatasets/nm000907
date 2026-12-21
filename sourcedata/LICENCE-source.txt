@@ -1,4 +1,1 @@
-Licence of the original release (doi:10.34894/tmf6j8) as stated by the source: CC0-1.0
-Licence URL: unknown
-Licence statement source: unknown
-Redistribution (census reading of the licence): unknown
+Licence stated by the original DataverseNL release (doi:10.34894/TMF6J8): CC0-1.0.

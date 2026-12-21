@@ -1,19 +1,7 @@
-# sourcedata of this NEMAR copy
+# Source data
 
-## dataverse_10.34894_tmf6j8/: the original release, original data archive (auxiliary document/image files removed)
+`sourcedata/dataverse_10.34894_tmf6j8/` contains five files from the DataverseNL release (DOI: https://doi.org/10.34894/TMF6J8): `HbDataLagBlink.mat`, `data_share.csv`, `metadata_behavioral_data.csv`, `MANIFEST.tsv`, and `EXCLUDED.tsv`. The manifest records file sizes and checksums. The two CSV files provide release-level behavioural data and variable descriptions; they are not merged into the BIDS participant table.
 
-- Source: dataverse doi:10.34894/tmf6j8, DOI https://doi.org/10.34894/TMF6J8, URL https://doi.org/10.34894/TMF6J8
-- Title (repository metadata): Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control
-- Retrieved: n/a by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC0-1.0 (unknown); see LICENCE-source.txt.
-- Files: 5 of 5 original files (141,032,302 of 141,032,302 bytes), same relative paths as released.
-- Checksums: dataverse_10.34894_tmf6j8/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 5}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 0 files) are not part of the release and are not included.
+The source states the licence as CC0-1.0; see `LICENCE-source.txt`. The release's recording files are converted to BIDS-NIRS in the dataset root. `participant_labels.tsv` documents source codes and BIDS labels.
 
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: dataverse_10.34894_tmf6j8/EXCLUDED.tsv.
-- Dates and times: 1 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
+`sourcedata/paper/` contains a plain-text copy of the repository record and its licence note. The associated paper is cited by DOI in the root README.
