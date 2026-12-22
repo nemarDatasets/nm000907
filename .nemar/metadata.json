@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control",
-  "description": "A BIDS-formatted derivative fNIRS dataset of 27 participants performing an attentional blink task, converted to SNIRF from a DataverseNL replication release. It contains processed oxygenated and deoxygenated hemoglobin changes (44 channels, 7.81 Hz, about 13.7 hours in total) and was collected to study the relation between individual multilingual language use and attentional control. Source behavioural and variable-description files are retained in sourcedata.",
-  "methods_description": "Processed hemoglobin concentration changes recorded with fNIRS (44 channels, 7.8125 Hz) during an attentional blink task. Source data were converted to BIDS-NIRS SNIRF format without filtering, resampling, cropping, or rescaling. Events were retained from the source stimulus groups.",
+  "description": "A BIDS derivative fNIRS dataset of 27 participants performing an attentional blink task, converted to SNIRF format from the DataverseNL replication release. It contains processed oxygenated and deoxygenated hemoglobin changes (44 channels, 7.81 Hz) with event tables for the lag conditions. The data accompany a study on the relation between individual multilingual language use and attentional control.",
+  "methods_description": "Processed hemoglobin concentration changes recorded with fNIRS (44 channels, 7.8125 Hz) during an attentional blink task in which the second target follows the first at lag 3 or lag 8. The conversion to BIDS-NIRS SNIRF applied no filtering, resampling, cropping, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -34,11 +34,6 @@
     },
     {
       "term": "Multilingualism"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
     }
   ],
   "related_identifiers": [
@@ -84,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a4213b7c2ce7275326ca16eb78eddeb57e7740c402b219c3d7bb50eec03d419b"
+  "source_hash": "b1fec7c22e87bb8da568bc54183dac79b799bcae8e4617bdde42dc499123c20e"
 }
