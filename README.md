@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a BIDS 1.10.0 derivative fNIRS dataset converted from the open DataverseNL release https://doi.org/10.34894/TMF6J8. It contains **27 subjects** and **27 SNIRF recordings** (one per subject), **44 channels per recording** (22 source-detector pairs, each with HbO and HbR), sampled at **7.81 Hz** (7.8125 Hz), with **13.74 hours** of recording in total.
+This BIDS 1.10.0 derivative contains continuous fNIRS data from the attentional blink task in DataverseNL release 1.1. It includes **27 subjects** and **27 SNIRF recordings** (one per subject), **44 channels per recording** (22 source-detector pairs, each with HbO and HbR), sampled at **7.8125 Hz** (0.128 seconds between samples), with **13.74 hours** of recording in total.
 
 The signals are processed oxygenated and deoxygenated hemoglobin changes, not raw optical intensities. The source authors converted raw intensity to optical density and then to hemoglobin changes with the modified Beer-Lambert law (partial path length correction of 0.1). The raw intensities are not in the release. No filtering, resampling, cropping or rescaling was applied during the conversion to BIDS.
 
@@ -16,17 +16,17 @@ Please cite both the dataset record and the preprint.
 
 ## Scope
 
-The release has three files. `HbDataLagBlink.mat` holds the fNIRS data and is fully converted here. `data_share.csv` (questionnaire and behavioural scores of 53 participants) and `metadata_behavioral_data.csv` (its variable descriptions) are not converted or included; they are available from the source record.
+Of the three release files, only `HbDataLagBlink.mat` contains fNIRS recordings. The conversion retained all 27 time series and their stimulus groups. It omitted the original MATLAB container, local folder descriptions and probe head mesh. `data_share.csv` (questionnaire and behavioural scores of 53 participants) and `metadata_behavioral_data.csv` (its variable descriptions) are not converted or included; they are available from the source record.
 
-The source record describes 55 students. The preprint states: "Due to technical issues, fNIRS was only recorded for a subset of the participants (n=27)." These 27 are the subjects in this dataset. Subject labels use the source release's own subject numbers, so the numbering has gaps. `participants.tsv` lists the labels only.
+The source record describes 55 students. The preprint states: "Due to technical issues, fNIRS was only recorded for a subset of the participants (n=27)." These 27 are the subjects in this dataset. `participants.tsv` contains only the 27 participant labels.
 
 ## Recording
 
-According to the preprint, data were recorded with a NIRScout system and NIRStar software (NIRx), with 8 sources and 8 detectors (760 and 850 nm) in an EasyCap textile cap. The montage covers the prefrontal cortex on both hemispheres.
+According to the preprint, data were recorded with a NIRScout system and NIRStar software (NIRx), with 8 sources and 8 detectors (760 and 850 nm) in an EasyCap textile cap. The preprint reports an acquisition rate of approximately 7.8 Hz. The montage covers the prefrontal cortex on both hemispheres.
 
 ## Task and events
 
-Participants performed an attentional blink task: they reported up to two targets in a rapid stream of items. The second target was the third (Lag 3) or eighth (Lag 8) item after the first. Event onsets mark the stimulus groups stored in the source file, and `value` is the stimulus amplitude stored there, not an event code.
+In `task-attentionalblink`, participants reported up to two targets in a rapid stream of items. The second target was the third (Lag 3) or eighth (Lag 8) item after the first. The 27 event tables contain 10,056 events. Onsets are relative to the first sample, and `value` is the stimulus amplitude stored there, not an event code.
 
 The release does not define its event names. Read against the conditions in the preprint, they presumably mean:
 
@@ -47,9 +47,13 @@ The release does not define its event names. Read against the conditions in the 
 
 ## Known issues
 
-- Subject 37 has no Lag 3 events: both Lag 3 groups are empty in the source file.
+- One recording has no Lag 3 events because both Lag 3 groups are empty in the source file.
 - Units are given as uM, following the convention of the toolbox used by the source authors; the release does not state a unit. With the 0.1 path length correction the values are larger than usual micromolar estimates.
 - The source file does not state the coordinate frame of the optode positions.
+
+## Privacy
+
+The SNIRF measurement date and time fields contain `unknown`. The participant table excludes demographics and questionnaire responses.
 
 ## Ethics
 

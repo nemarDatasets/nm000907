@@ -429,7 +429,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     t = dataset_name(row, cfg, src_dd)
     L.append(f'# {t}\n')
     L.append('project data copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
-             'It is not for publication by this deposit; please obtain and cite the original release.\n')
+             'Please cite the original data release.\n')
     if is_derivative(cfg):
         L.append('## Dataset type: derivative\n')
         L.append('- ' + derivative_text(cfg))

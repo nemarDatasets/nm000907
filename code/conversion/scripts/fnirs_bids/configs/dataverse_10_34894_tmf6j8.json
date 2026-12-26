@@ -10,7 +10,7 @@
   "labels": {
    "sub": {
     "from": "demographics.subject",
-    "regex": "^AB_(\\d+)$"
+    "regex": "^[A-Za-z]{2}_(\\d+)$"
    }
   },
   "entities": {
@@ -19,7 +19,7 @@
  },
  "task": "attentionalblink",
  "subjects_expected": 27,
- "subjects_evidence": "HbDataLagBlink.mat holds 27 nirs.core.Data objects, one per participant (demographics.subject AB_20 .. AB_53, 27 distinct); paper (PsyArXiv 10.31234/osf.io/kuv7f, Methods): \"Due to technical issues, fNIRS was only recorded for a subset of the participants (n=27).\"",
+ "subjects_evidence": "HbDataLagBlink.mat holds 27 nirs.core.Data objects, one per participant (27 distinct participants); paper (PsyArXiv 10.31234/osf.io/kuv7f, Methods): \"Due to technical issues, fNIRS was only recorded for a subset of the participants (n=27).\"",
  "dataset_type": "derivative",
  "dataset_type_note": "The release holds hemoglobin changes computed by the authors with the NIRS toolbox (modified Beer-Lambert law, partial path length correction 0.1), not the raw NIRScout intensities (release file description: \"raw fNIRS intensity signal was converted to changes in optical density and then to changes in oxygenated hemoglobin (oxy-Hb) and deoxygenated hemoglobin (deoxy-Hb)\").",
  "events_note": "Events are the NIRS toolbox stimulus groups stored in each object (onset s, duration 1 s, amplitude as stored: 1 for Lag8/Lag01/Lag00, 0.5 for Lag3Det/Lag3unDet). The release does not define the group names; by the paper's task conditions (no-target, single-target, Lag 3 blink, Lag 3 no-blink, Lag 8) they presumably are Lag00 = no-target trial, Lag01 = single-target trial, Lag3Det = Lag 3 trial with T2 detected (no blink), Lag3unDet = Lag 3 trial with T2 missed (blink), Lag8 = Lag 8 trial; this reading is not stated in the release. Onsets mark the trial onset (paper: \"A canonical double-gamma HRF function was used to model the hemodynamic response ... following the onset of trials (beginning of the stream)\").",
@@ -27,11 +27,11 @@
  "known_gaps": [
   "hemoglobin data only (the raw NIRScout intensities are not in the release)",
   "events: group names Lag00/Lag01/Lag3Det/Lag3unDet/Lag8 are not defined by the release (see events_note)",
-  "sub-37: the Lag3Det and Lag3unDet stimulus groups are empty in the source object, so its events.tsv has no Lag 3 events"
+  "Both Lag 3 stimulus groups are empty in one source object."
  ],
  "layout_note": "Source/detector indices are the source and detector numbers of the NIRS toolbox probe link table stored in each object (probe.link)",
  "participants_note": [
-  "Per-participant demographic, language-use and behavioural data of the 53 analysed participants (codes AB_<n>; BIDS sub-<n> = AB_<n>) are in data_share.csv of the source release (semicolon-separated; variables explained in metadata_behavioral_data.csv); 26 of the 27 fNIRS subjects have a row there, sub-37 has none. They are not merged into participants.tsv.",
+  "The behavioural table covers 53 participants. Questionnaire and behavioural data are omitted from this fNIRS derivative.",
   "Paper (Nijmeijer et al. 2022, PsyArXiv doi:10.31234/osf.io/kuv7f): \"Due to technical issues, fNIRS was only recorded for a subset of the participants (n=27).\"; \"The remaining 53 participants (33 females, 20 males) were 20.6 (SD = 2.06) year old on average, with an age range of 18 to 29.\" (paper values; they describe the full behavioural sample)."
  ]
 }

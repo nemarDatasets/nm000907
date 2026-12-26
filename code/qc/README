@@ -7,7 +7,7 @@
 - hbr: FLAG in 27 recordings; declared units channels.tsv {"uM": 594}, SNIRF {"uM": 594}; median channel SD 26.8454; magnitudes suggest {"nM": 1}; declared unit implies median SD 51.9 uM (outside 0.005-50.0 uM); magnitudes fit nM (scaling factor ~1e+3)
 - Sampling: sidecar SamplingFrequency {"7.8125": 27}; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 27}.
 - Events: 10056 events in 27 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
-- Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
+- The converter used the NIRS Toolbox micromolar convention. The source record gives a partial path length correction of 0.1. The amplitude flag alone does not establish a different unit.
 
 ## Channels (channels.json, recordings.tsv)
 

@@ -1,46 +1,52 @@
+1.0.18	2026-12-26
+  - Reconciled the source file history with the current derivative of DataverseNL 1.1 (10.34894/TMF6J8).
+  - README.md now distinguishes the acquisition and stored sampling rates and lists the conversion omissions and event count.
+  - Updated the participant and conversion descriptions. Replaced obsolete example metadata and label links in the conversion notes with a pointer to the release documentation.
+  - Clarified the hemoglobin unit convention and refreshed NeuralReport. The 27 SNIRF recordings and their event tables are unchanged.
+
 1.0.17	2026-12-26
-	- README: rewritten for the current tree; statements about the removed sourcedata/ files are gone, and the event-name reading, participant scope and known issues were added.
-	- Added the recording device and cap manufacturer from the associated preprint to the nirs.json sidecars, and level descriptions to the events sidecar.
-	- code/: removed references to other repositories, repaired two literature API addresses, moved the source file inventory from inputs/census_measure.json into reproduce.py, and made run.sh take a downloaded copy of the source release.
-	- Removed the paper-match working notes (code/paper_match), which predated the reading of the preprint.
-	- Tidied participants.json and the fnirs-montage documentation. No recording, channel, optode or event table was changed.
+  - This release follows the December 25 removal of sourcedata/ by NEMAR. The 27 converted recordings remain in place.
+  - README: rewritten for the current tree; statements about the removed sourcedata/ files are gone, and the event-name reading, participant scope and known issues were added.
+  - Added the recording device and cap manufacturer from the associated preprint to the nirs.json sidecars, and level descriptions to the events sidecar.
+  - code/: removed references to other repositories, repaired two literature API addresses, moved the source file inventory from inputs/census_measure.json into reproduce.py, and made run.sh take a downloaded copy of the source release.
+  - Removed the paper-match working notes (code/paper_match), which predated the reading of the preprint.
+  - Tidied participants.json and the fnirs-montage documentation. No recording, channel, optode or event table was changed.
 
 1.0.16	2026-12-22
-	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-	- Removed remaining personal contact details and workstation or cluster identifiers from code/ and derivative metadata; no file was removed.
-	- README and the notes on the source files: corrected the source file count, explained the event names, and quoted the ethics approval sentence of the associated preprint, also in EthicsApprovals.
-	- Regenerated derivatives/neuralreport/ on this revision. No recording, event or participant value was changed.
+  - Removed remaining personal contact details and workstation or cluster identifiers from code/ and derivative metadata; no file was removed.
+  - README and the notes on the source files: corrected the source file count, explained the event names, and quoted the ethics approval sentence of the associated preprint, also in EthicsApprovals.
+  - Regenerated derivatives/neuralreport/ on this revision. No recording, event or participant value was changed.
 
 1.0.15	2026-12-21
-	- Scrubbed internal paths and pipeline references; corrected source version and metadata; condensed documentation.
+  - Scrubbed internal paths and pipeline references; corrected source version and metadata; condensed documentation.
 
 1.0.14	2026-12-15
-	- Updated metadata date.
+  - Updated metadata date.
 1.0.13	2026-12-06
-	- Refreshed version history and reconciled README with the 27-subject tree.
+  - Refreshed version history and reconciled README with the 27-subject tree.
 1.0.12	2026-12-02
-	- Aligned dataset title, citation, overview, licence, and ethics metadata.
+  - Aligned dataset title, citation, overview, licence, and ethics metadata.
 1.0.11	2026-12-01
-	- Removed flagged document/image files; recording data unchanged.
+  - Removed flagged document/image files; recording data unchanged.
 1.0.10	2026-11-30
-	- Corrected source-code mapping documentation; no data changed.
+  - Corrected source-code mapping documentation; no data changed.
 1.0.9	2026-11-18
-	- Updated source licence note.
+  - Updated source licence note.
 1.0.8	2026-11-18
-	- Recorded version and added the CC0-1.0 licence.
+  - Recorded version and added the CC0-1.0 licence.
 1.0.7	2026-11-18
-	- Revised licence and publication wording.
+  - Revised licence and publication wording.
 1.0.6	2026-11-17
-	- Corrected sourcedata documentation; signal data unchanged.
+  - Corrected sourcedata documentation; signal data unchanged.
 1.0.5	2026-11-14
-	- Updated title and converter CodeURL.
+  - Updated title and converter CodeURL.
 1.0.4	2026-11-13
-	- Revised paper-match notes.
+  - Revised paper-match notes.
 1.0.3	2026-11-11
-	- Added fNIRS montage derivative and provenance records.
+  - Added fNIRS montage derivative and provenance records.
 1.0.2	2026-11-08
-	- Added paper-match notes and paper text.
+  - Added paper-match notes and paper text.
 1.0.1	2026-11-06
-	- Added sourcedata, conversion code, quality checks, and processing configuration.
+  - Added sourcedata, conversion code, quality checks, and processing configuration.
 1.0.0	2026-11-06
-	- Initial release.
+  - Initial release.

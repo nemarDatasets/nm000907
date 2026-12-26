@@ -1,6 +1,6 @@
 # code/ of this NEMAR deposit
 
-- conversion/scripts/: the fnirs_bids converter as it was at commit 546deb190c, with local paths and contact details replaced by placeholders (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/dataverse_10_34894_tmf6j8.json when one was used).
+- conversion/scripts/: the fnirs_bids converter based on commit 546deb190c, with local paths and contact details replaced by placeholders (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/dataverse_10_34894_tmf6j8.json for this release).
 - conversion/inputs/: the census and plan records the converter reads for this dataset (metadata and source location).
 - conversion/run.sh: re-runs the conversion from a downloaded copy of the source release (https://doi.org/10.34894/TMF6J8) into a new directory (python + requirements.txt). Local paths in the scripts were replaced by the placeholder <PATH_TO_DATA> and must be set first.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
