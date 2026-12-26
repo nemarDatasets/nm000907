@@ -2,6 +2,7 @@
 	- README: rewritten for the current tree; statements about the removed sourcedata/ files are gone, and the event-name reading, participant scope and known issues were added.
 	- Added the recording device and cap manufacturer from the associated preprint to the nirs.json sidecars, and level descriptions to the events sidecar.
 	- code/: removed references to other repositories, repaired two literature API addresses, moved the source file inventory from inputs/census_measure.json into reproduce.py, and made run.sh take a downloaded copy of the source release.
+	- Removed the paper-match working notes (code/paper_match), which predated the reading of the preprint.
 	- Tidied participants.json and the fnirs-montage documentation. No recording, channel, optode or event table was changed.
 
 1.0.16	2026-12-22
