@@ -1,30 +1,56 @@
 # Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 ## Overview
 
-This is a BIDS 1.10.0 derivative fNIRS dataset based on the open release at [DataverseNL](https://doi.org/10.34894/TMF6J8). It contains **27 subjects**, **27 SNIRF recordings**, **44 channels per recording**, sampled at **7.81 Hz** (7.8125 Hz), with **13.74 hours** total recording duration. The released data contain processed oxygenated and deoxygenated hemoglobin changes, not raw optical intensities. The conversion preserves the recorded values and time vectors.
+This is a BIDS 1.10.0 derivative fNIRS dataset converted from the open DataverseNL release https://doi.org/10.34894/TMF6J8. It contains **27 subjects** and **27 SNIRF recordings** (one per subject), **44 channels per recording** (22 source-detector pairs, each with HbO and HbR), sampled at **7.81 Hz** (7.8125 Hz), with **13.74 hours** of recording in total.
 
-The source release identifies its licence as **CC0-1.0**, matching this dataset's `LICENSE` and `dataset_description.json`. Please cite Saskia Nijmeijer, *Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control*, https://doi.org/10.34894/TMF6J8, and the associated paper, https://doi.org/10.31234/osf.io/kuv7f.
+The signals are processed oxygenated and deoxygenated hemoglobin changes, not raw optical intensities. The source authors converted raw intensity to optical density and then to hemoglobin changes with the modified Beer-Lambert law (partial path length correction of 0.1). The raw intensities are not in the release. No filtering, resampling, cropping or rescaling was applied during the conversion to BIDS.
 
-## Contents and provenance
+## Source
 
-The 27 recordings are in `sub-*/nirs/` as SNIRF files, with BIDS sidecars, channel tables, optode tables, and event tables. Every BIDS subject label equals the release's own subject number; `sourcedata/participant_labels.tsv` lists them.
+- Dataset record: Saskia Nijmeijer, *Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control*, DataverseNL, version 1.1, https://doi.org/10.34894/TMF6J8 (DOI 10.34894/TMF6J8).
+- Associated preprint: https://doi.org/10.31234/osf.io/kuv7f.
+- Licence: CC0-1.0, as stated by the source record.
 
-The three original release files are retained in `sourcedata/dataverse_10.34894_tmf6j8/`: `HbDataLagBlink.mat`, `data_share.csv`, and `metadata_behavioral_data.csv`. `MANIFEST.tsv` (sizes and checksums) and `EXCLUDED.tsv` were added for this dataset. The two CSV files contain release-level behavioural and variable-description data; they are not merged into `participants.tsv`. `sourcedata/paper/` contains a plain-text copy of the associated repository record and its licence note. `sourcedata/README` and `sourcedata/LICENCE-source.txt` describe the source files and licence.
+Please cite both the dataset record and the preprint.
 
-The source data are already processed hemoglobin changes. No filtering, resampling, cropping, or rescaling was applied during conversion. Events are retained from the source stimulus groups under the source's own names (`Lag00`, `Lag01`, `Lag3Det`, `Lag3unDet`, `Lag8`). `value` is the stimulus amplitude stored in the source, not an event code. In the preprint's attentional blink task the second target follows the first at lag 3 or lag 8; the release does not define the individual group names. See `task-attentionalblink_events.json` for event metadata.
+## Scope
 
-## Directory layout
+The release has three files. `HbDataLagBlink.mat` holds the fNIRS data and is fully converted here. `data_share.csv` (questionnaire and behavioural scores of 53 participants) and `metadata_behavioral_data.csv` (its variable descriptions) are not converted or included; they are available from the source record.
 
-- `sub-*/nirs/`: 27 SNIRF recordings and their BIDS NIRS sidecars.
-- `derivatives/fnirs-montage/`: fsaverage-space optode/channel positions, montage tables, and documentation.
-- `derivatives/neuralreport/`: generated dataset report.
-- `code/`: conversion source and inputs, processing configuration, QC records, and review/provenance documents.
-- `sourcedata/`: the three source release files with their manifest, subject label list, source documentation, and paper text.
-- `dataset_description.json`, `participants.tsv`, `participants.json`, and task-level event metadata: dataset and participant descriptions.
+The source record describes 55 students. The preprint states: "Due to technical issues, fNIRS was only recorded for a subset of the participants (n=27)." These 27 are the subjects in this dataset. Subject labels use the source release's own subject numbers, so the numbering has gaps. `participants.tsv` lists the labels only.
+
+## Recording
+
+According to the preprint, data were recorded with a NIRScout system and NIRStar software (NIRx), with 8 sources and 8 detectors (760 and 850 nm) in an EasyCap textile cap. The montage covers the prefrontal cortex on both hemispheres.
+
+## Task and events
+
+Participants performed an attentional blink task: they reported up to two targets in a rapid stream of items. The second target was the third (Lag 3) or eighth (Lag 8) item after the first. Event onsets mark the stimulus groups stored in the source file, and `value` is the stimulus amplitude stored there, not an event code.
+
+The release does not define its event names. Read against the conditions in the preprint, they presumably mean:
+
+| trial_type | presumed condition |
+| --- | --- |
+| `Lag00` | no-target trial |
+| `Lag01` | single-target trial |
+| `Lag3Det` | Lag 3 trial, second target reported (no blink) |
+| `Lag3unDet` | Lag 3 trial, second target missed (blink) |
+| `Lag8` | Lag 8 trial |
+
+## Contents
+
+- `sub-*/nirs/`: SNIRF recordings with BIDS sidecars and channel, optode and event tables.
+- `derivatives/fnirs-montage/`: approximate optode and channel positions in fsaverage space.
+- `derivatives/neuralreport/`: automated quality report covering all 27 recordings.
+- `code/`: conversion scripts, processing example, and quality-check and review records.
+
+## Known issues
+
+- Subject 37 has no Lag 3 events: both Lag 3 groups are empty in the source file.
+- Units are given as uM, following the convention of the toolbox used by the source authors; the release does not state a unit. With the 0.1 path length correction the values are larger than usual micromolar estimates.
+- The source file does not state the coordinate frame of the optode positions.
 
 ## Ethics
 
-Quoted from the associated preprint (https://doi.org/10.31234/osf.io/kuv7f): "The study was approved by the local ethics committee of the faculty of Behavioral and Social Sciences of the University of Groningen and written informed consent was given by all participants." The release includes fNIRS data from 27 participants; behavioural information in the source release describes a broader sample and is not represented as 27-recording data here.
+Quoted from the associated preprint (https://doi.org/10.31234/osf.io/kuv7f): "The study was approved by the local ethics committee of the faculty of Behavioral and Social Sciences of the University of Groningen and written informed consent was given by all participants."

@@ -1437,7 +1437,7 @@ def cmd_meta(argv):
                 m['paper_doi_src'] = 'DataCite relatedIdentifiers'
             if m['paper_doi']:
                 try:
-                    w = _http_json('https://api.openalex.org<PATH_TO_DATA>s/doi:' + m['paper_doi'])
+                    w = _http_json('https://api.openalex.org/works/doi:' + m['paper_doi'])
                     inv = w.get('abstract_inverted_index') or {}
                     pos = sorted((p, word) for word, ps in inv.items() for p in ps)
                     m['abstract'] = ' '.join(wd for _, wd in pos)[:5000]
@@ -1485,7 +1485,7 @@ def title_search(rows, cache, sleep=0.3):
         if len(_norm_title(t)) < 5:
             continue
         try:
-            j = _http_json('https://api.openalex.org<PATH_TO_DATA>s?per-page=5&search=' + urllib.parse.quote(t))
+            j = _http_json('https://api.openalex.org/works?per-page=5&search=' + urllib.parse.quote(t))
         except Exception as ex:  # noqa: BLE001
             m['title_search_error'] = repr(ex)[:120]
             continue

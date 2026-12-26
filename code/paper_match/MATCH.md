@@ -1,5 +1,7 @@
 # Paper/report match of this deposit
 
+This record was written on 2026-11-08 from the repository record only. The associated preprint (https://doi.org/10.31234/osf.io/kuv7f) was read later; the ethics sentence, the recording device and the reason for 27 fNIRS participants in the main README come from it.
+
 - Repository record: Nijmeijer, Saskia (first author) (2022). Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control. https://doi.org/10.34894/tmf6j8
 - Association: no-paper (data statement: DataverseNL 'Replication Data for: Attending multiple languages' (record and landing page; the PsyArXiv preprint was not fetched) / deposit Refe [...]; N: 55 students in the dataset / deposit 27 sub-* folders; authors: Nijmeijer, Saskia / deposit Authors: Nijmeijer, Saskia).
 - Checked against commit 081e16e29dfe of this dataset.

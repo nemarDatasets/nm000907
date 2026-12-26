@@ -1,4 +1,4 @@
-"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (project data)."""
+"""Run fnirs_bids.convert with the bundled census inputs and a downloaded copy of the source release."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):
@@ -19,7 +19,8 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# file inventory of the source release (no per-recording entries: the config file selects HbDataLagBlink.mat)
+meas = {'recordings': [], 'sidecars': [], 'participants': [], 'channels_tsv': [], 'events_types': {}, 'errors': [], 'exts': {'csv': 2, 'tsv': 1, '': 1, 'mat': 1}, 'n_files': 5, 'bytes': 141032302, 'bids_dirs': [], 'kind_counts': {'generic': 4}, 'generic_derivative_skipped': 0, 'generic_candidates': 3, 'state': 'measured'}
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

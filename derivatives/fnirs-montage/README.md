@@ -1,6 +1,6 @@
 # fnirs-montage derivative of nm000907
 
-Optode and channel positions of this dataset's recordings in **fsaverage** space. Created with the project data fNIRS geometry lane (project data) from the SNIRF probe of each recording and the BIDS sidecars, read from base commit `551f463518a23eaf36c38f5df26417c2b466d944` (refs/remotes/origin/main of the project data clone). Raw files are not modified.
+Optode and channel positions of this dataset's recordings in **fsaverage** space. Created from the SNIRF probe of each recording and the BIDS sidecars, read from base commit `551f463518a23eaf36c38f5df26417c2b466d944`. Raw files are not modified.
 
 ## Space
 

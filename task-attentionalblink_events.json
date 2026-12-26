@@ -8,7 +8,14 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Stimulus group name as stored in the source file. The release does not define the names; the levels are a reading based on the task conditions in the associated preprint (doi:10.31234/osf.io/kuv7f).",
+    "Levels": {
+      "Lag00": "presumably no-target trial",
+      "Lag01": "presumably single-target trial",
+      "Lag3Det": "presumably Lag 3 trial with the second target reported (no blink)",
+      "Lag3unDet": "presumably Lag 3 trial with the second target missed (blink)",
+      "Lag8": "presumably Lag 8 trial"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

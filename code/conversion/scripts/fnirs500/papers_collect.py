@@ -513,7 +513,7 @@ def cmd_reverse():
                         relation='mentions dataset id in full text', source='europepmc-fulltext', query=s, hitcount=hc,
                         paper=rec, evidence=f'Europe PMC full-text search {q} (hitCount {hc})')
         for doi in side.get('dataset_dois') or []:
-            st, js, _ = jget('https://api.crossref.org<PATH_TO_DATA>s?rows=50&mailto=' + MAILTO + '&filter=relation.object:' + urllib.parse.quote(doi, safe=''))
+            st, js, _ = jget('https://api.crossref.org/works?rows=50&mailto=' + MAILTO + '&filter=relation.object:' + urllib.parse.quote(doi, safe=''))
             for it in ((js or {}).get('message') or {}).get('items') or []:
                 rel = it.get('relation') or {}
                 rtypes = [k for k, v in rel.items() if any(clean_doi(x.get('id')) == doi for x in v)]
@@ -548,7 +548,7 @@ def cmd_title():
         except (TypeError, ValueError):
             y = None
         sn = first_surnames(r)
-        base = 'https://api.crossref.org<PATH_TO_DATA>s?rows=8&mailto=' + MAILTO + '&select=DOI,title,author,issued,type,container-title,relation'
+        base = 'https://api.crossref.org/works?rows=8&mailto=' + MAILTO + '&select=DOI,title,author,issued,type,container-title,relation'
         qs = []
         tq = urllib.parse.quote(title[:300])
         flt = ''
