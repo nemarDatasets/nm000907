@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control",
-  "description": "Continuous functional near-infrared spectroscopy (fNIRS) recordings from 27 participants performing an attentional blink task, converted to BIDS-NIRS from a DataverseNL replication release. The data contain oxygenated and deoxygenated hemoglobin changes over prefrontal cortex (44 channels, 7.8125 Hz), with stimulus events for Lag 3 and Lag 8 conditions. They were collected to study the relation between individual multilingual language use and attentional control.",
-  "methods_description": "fNIRS was recorded with a NIRScout system and NIRStar software (NIRx) using 8 sources and 8 detectors (760 and 850 nm) in an EasyCap textile cap covering bilateral prefrontal cortex. Raw intensities were converted to optical density and then to hemoglobin concentration changes using the modified Beer-Lambert law (partial path length correction 0.1). Participants performed an attentional blink task in which the second target appeared at Lag 3 or Lag 8.",
+  "description": "Continuous fNIRS recordings from 27 participants performing an attentional blink task, converted to BIDS-NIRS from a DataverseNL replication release. The data are processed oxygenated and deoxygenated hemoglobin changes over the prefrontal cortex (44 channels, 7.8125 Hz). They were collected to examine how individual multilingual language use relates to attentional control.",
+  "methods_description": "Data were recorded with a NIRScout system and NIRStar software (NIRx) using 8 sources and 8 detectors (760 and 850 nm) in an EasyCap textile cap covering bilateral prefrontal cortex. Participants performed an attentional blink task with Lag 3 and Lag 8 conditions. The source authors converted raw intensity to optical density, then to hemoglobin changes with the modified Beer-Lambert law (partial path length correction 0.1).",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -77,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b79b94077c1d2bab1367f207a675eb51a5f149ced3c7d676e29cff7b97f453aa"
+  "source_hash": "da0da06ae15aea5173e43b122dea5cdc0730f42305d14a380a544a75de2fd552"
 }
