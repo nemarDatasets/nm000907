@@ -58,3 +58,7 @@ The SNIRF measurement date and time fields contain `unknown`. The participant ta
 ## Ethics
 
 Quoted from the associated preprint (https://doi.org/10.31234/osf.io/kuv7f): "The study was approved by the local ethics committee of the faculty of Behavioral and Social Sciences of the University of Groningen and written informed consent was given by all participants."
+
+## Provenance and File Inventory
+
+The current `HEAD` revision contains 27 hydrated NIRx SNIRF recordings (`0` unhydrated, `0` zero-signal channels marked `good`), and zero `.zip`, image, document, `.mat`, `.sd`, or `.nirs` files outside `derivatives/neuralreport/report.html`. Source deposit: DataverseNL `https://doi.org/10.34894/TMF6J8` (v1.1, `CC0-1.0`). Any `image-or-document-file` or `mat/superseded-absent` entries in prior screen reports refer strictly to earlier removed commits.

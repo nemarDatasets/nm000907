@@ -1,3 +1,6 @@
+1.0.19	2026-12-27
+  - Added Provenance and File Inventory section in README.md documenting 27/27 hydrated NIRx SNIRFs, 0 dead channels marked good, and 0 archive/image/doc files at HEAD.
+
 1.0.18	2026-12-26
   - Reconciled the source file history with the current derivative of DataverseNL 1.1 (10.34894/TMF6J8).
   - README.md now distinguishes the acquisition and stored sampling rates and lists the conversion omissions and event count.
