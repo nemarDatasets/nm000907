@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000907-blue)](https://doi.org/10.82901/nemar.nm000907)
+
 # Replication Data for: Attending multiple languages: the relation between individual multilingual language use and attentional control
 
 ## Overview
